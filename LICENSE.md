@@ -1,4 +1,4 @@
-#  
+#  rare break a brainrot egg Script offers the most advanced break a brainrot egg Script, with silent aim and aimbot. Perfect for dominating any match.
 
 
 
